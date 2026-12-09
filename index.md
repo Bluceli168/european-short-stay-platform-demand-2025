@@ -32,7 +32,7 @@ I then use the regional records when checking the article’s Q4 map.
 
 plskd
 
-![Dashboard](./2025-European-Short-Stay-Dashboard.webp)
+![Dashboard](./2025-European-Short-Stay-Dashboard.png)
 
 for above dashboard kindly link to my below Tableau account :
 
